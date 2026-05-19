@@ -17,13 +17,12 @@ body{
     line-height: 1.4;
 }
 .container{
-    background: transparent;
     background-color: aliceblue;
     text-align: center;
     width: min(90%, 70rem);
     height: 80%;
-    margin: 3rem auto;
-    border-radius: 2rem;
+    margin: 3em auto;
+    border-radius: 2em;
 }
 header{
     display: flex;
@@ -31,9 +30,9 @@ header{
     align-items: center;
     margin: 4rem auto;
     gap: 2rem;
-}
+}alice
 header h1{
-    font-size: clamp(3rem,6vh,5rem);
+    font-size: clamp(3rem,8vw,5rem);
     color: #0a1757;
 }
 header img{
@@ -65,10 +64,11 @@ main{
 .add button{
     cursor: pointer;
     width: 15%;
-    border-radius: 2.5rem 2.5rem 2.5rem 2.5rem;
+    border-radius: 2.5rem;
     background-color: #fc5742;
     color: white;
     border: none;
+    font-size: clamp(1.5rem,5vw,2rem);
 }
 .todo{
     overflow-y: auto;
@@ -77,12 +77,14 @@ main{
 .todo ul{
     list-style: none;
     text-align: left;
-    padding-left: 3rem;
+    padding-left: clamp(1rem,2vw,3rem);
 }
 .todo ul li{
     margin: 2.5rem 5rem 2.5rem 2.5rem;
     display: flex;
     justify-content: space-between;
+    font-size: clamp(1.6rem,4vw,2.3rem);
+    word-break: break-word;
 }
 label{
     font-size: 2.7rem   ;
@@ -93,29 +95,17 @@ label{
     font-size: 2.3rem;
     text-decoration: line-through;
 }
-/* input[type="checkbox"]{
-    appearance: none;
-    border: rgb(177, 179, 182),solid;
-    height: 3rem;
-    width: 3rem;
-    border-radius: 50%;
+ input[type="checkbox"]{
+    height: 2rem;
+    width: 2rem;
 
 }
-input[type="checkbox"]::before{
-    scale: 1;
-    content: "";
-    background-color: #fc5742;
-    color: #fc5742;
-    height: 2.5rem;
-    width: 2.5rem;
-
-} */
 .icon{
     display: flex;
     gap: clamp(1rem,2vw,3rem);
 }
 i{
-    font-size: clamp(0.5rem,25vw,2rem);
+    font-size: clamp(1.4rem,2vw,2rem);
     cursor: pointer;
 }
 .fa-check{
