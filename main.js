@@ -1,5 +1,5 @@
 const ul=document.querySelector(".todo ul");
-let date=()=>{return `${new Date().getDate()}.${new Date().getMonth()}.${new Date().getFullYear()}.${new Date().getHours()}.${new Date().getMinutes()}.${new Date().getSeconds()}`;}
+let date=()=>{return `${new Date().getDate()}.${new Date().getMonth()+1}.${new Date().getFullYear()}.${new Date().getHours()}.${new Date().getMinutes()}.${new Date().getSeconds()}`;}
 console.log(date);
 let inp=document.getElementById("input-text");
 const counter=(()=>{
